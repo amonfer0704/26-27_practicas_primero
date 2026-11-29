@@ -76,6 +76,7 @@ function inicioCuerpo(string $cabecera, array $ubicacion =[])
                     <li><a href="/aplicacion/relacion3/index.php">Ejercicios relacion 3</a></li>
                     <li><a href="/aplicacion/relacion4/index.php">Ejercicios relacion 4</a></li>
                     <li><a href="/aplicacion/relacion5/index.php">Ejercicios relacion 5</a></li>
+                    <li><a href="/aplicacion/relacion7/index.php">Ejercicios relacion 7</a></li>
                  </ul> 
                 
             </div>
@@ -88,12 +89,13 @@ function inicioCuerpo(string $cabecera, array $ubicacion =[])
                             echo "<a href = '{$elemento["ENLACE"]}'>";
                         }
                         echo $elemento["TEXTO"] . "&nbsp;&nbsp;";
+                        if(isset($elemento["ENLACE"])){
+                            echo "</a>";
+                        }
                     }
                     if (isset($elemento["ADICIONAL"])) {
                         echo "&nbsp;&nbsp;" . $elemento["ADICIONAL"];
                     }
-                    
-                    echo "</a>";
                     
                     echo "&nbsp;&nbsp;";
 
